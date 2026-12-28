@@ -1,0 +1,24 @@
+Source-Available License — Invoice PDF to Spreadsheet (Free Edition)
+
+Copyright (c) {{YEAR}} {{COPYRIGHT_HOLDER}}
+
+This software is source-available, not open source under an OSI-approved
+license. You may use, copy, and modify it for personal use and for internal
+use within your own organization, free of charge.
+
+You may NOT:
+1. Sell, resell, rent, or sublicense this software or a derivative of it;
+2. Redistribute it, or a derivative of it, to third parties, whether free
+   or paid, including publishing it in another repository or package;
+3. Offer it, or a derivative of it, as a hosted or paid service to others;
+4. Remove or alter this license notice.
+
+For commercial licensing, the paid edition, or custom development, contact:
+{{CONTACT_EMAIL}}
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THE SOFTWARE. Always verify extracted data against the original
+invoices before booking or filing taxes.
